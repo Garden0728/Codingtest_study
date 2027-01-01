@@ -6,7 +6,7 @@
 #         self.right = None
 
 ##236. 이진 트리의 최소 공통 조상 문제
-
+##재귀로 풀어나감
 class Solution(object):
     def lowestCommonAncestor(self, root, p, q):
         """

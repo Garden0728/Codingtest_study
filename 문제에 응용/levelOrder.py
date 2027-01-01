@@ -1,0 +1,7 @@
+from collections import deque
+
+class Node:
+    def __init__(self,left=None,right=None,value=None):
+        self.left = left
+        self.right = right
+        self.value = value
